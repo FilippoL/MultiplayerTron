@@ -4,7 +4,7 @@ Based on the game Tron: a two-player 3D game on a custom engine, written in plai
 
 ## Status
 
-A 2017 project, not maintained. The repository holds the C++ sources and shaders only: there is no Visual Studio project file, and the `Media/` folder the code loads (textures, models, music) is not included, so it does not build and run as is.
+An old project from 2017, not maintained. The repository holds the C++ sources and shaders only: there is no Visual Studio project file, and the `Media/` folder the code loads (textures, models, music) is not included, so it does not build and run as is.
 
 ## Stack
 
